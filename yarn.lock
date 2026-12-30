@@ -3402,8 +3402,8 @@ type-fest@^0.11.0:
   resolved "https://registry.npmjs.org/type-fest/-/type-fest-0.11.0.tgz"
 
 ua-parser-js@^1.0.33:
-  version "1.0.35"
-  resolved "https://registry.yarnpkg.com/ua-parser-js/-/ua-parser-js-1.0.35.tgz#c4ef44343bc3db0a3cbefdf21822f1b1fc1ab011"
+  version "1.0.42"
+  resolved "https://registry.yarnpkg.com/ua-parser-js/-/ua-parser-js-1.0.42.tgz#ac012c8667a0f2607bc67a5a12621fcd11cabf34"
 
 uberproto@^1.1.0:
   version "1.2.0"
